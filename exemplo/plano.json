@@ -1,0 +1,43 @@
+{
+  "distance_km": 42,
+  "truck_m3": 18,
+  "helpers": 3,
+  "items": [
+    {
+      "name": "Living room",
+      "boxes": 18,
+      "volume_m3": 4.2,
+      "fragile": false
+    },
+    {
+      "name": "Kitchen",
+      "boxes": 14,
+      "volume_m3": 2.6,
+      "fragile": true
+    },
+    {
+      "name": "Bedroom",
+      "boxes": 16,
+      "volume_m3": 5.0,
+      "fragile": false
+    },
+    {
+      "name": "Office",
+      "boxes": 9,
+      "volume_m3": 1.8,
+      "fragile": true
+    },
+    {
+      "name": "Bathroom",
+      "boxes": 6,
+      "volume_m3": 0.9,
+      "fragile": true
+    },
+    {
+      "name": "Garage",
+      "boxes": 12,
+      "volume_m3": 3.4,
+      "fragile": false
+    }
+  ]
+}
